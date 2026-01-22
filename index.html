@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageMark Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            padding: 60px;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+
+        h3 {
+            font-size: 20px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #666;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .contact {
+            background: #e7f3ff;
+            border-left: 4px solid #2196F3;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .last-updated {
+            text-align: right;
+            color: #999;
+            font-size: 14px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PageMark Privacy Policy</h1>
+
+        <div class="highlight">
+            <strong>Last Updated:</strong> January 22, 2026
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>
+            PageMark ("we", "our") takes your privacy seriously. This Privacy Policy explains how the PageMark extension collects, uses, and protects your information.
+        </p>
+        <p>
+            PageMark is a web text highlighting tool that helps you mark, manage, and review important content on web pages. We are committed to protecting your privacy and ensuring that your data remains secure and private.
+        </p>
+
+        <h2>2. Data We Collect</h2>
+        
+        <h3>2.1 Data We Collect</h3>
+        <p>PageMark <strong>does not collect any user data</strong>. The extension only stores the following information locally in your browser:</p>
+        
+        <ul>
+            <li><strong>Highlight Data</strong>: Text content you selected, highlight positions, colors, tags, and notes</li>
+            <li><strong>User Settings</strong>: Your default highlight color preferences</li>
+        </ul>
+
+        <h3>2.2 Data We Do NOT Collect</h3>
+        <ul>
+            <li>❌ Your browsing history</li>
+            <li>❌ Your personal information</li>
+            <li>❌ Your IP address</li>
+            <li>❌ Your device information</li>
+            <li>❌ Any analytics data</li>
+            <li>❌ Any tracking information</li>
+            <li>❌ Any web page content (except text you actively highlight)</li>
+        </ul>
+
+        <h2>3. Data Usage</h2>
+        <p>
+            All data stored locally in your browser is only used for:
+        </p>
+        <ul>
+            <li>Displaying highlights you created on web pages</li>
+            <li>Managing and organizing your highlights in the sidebar</li>
+            <li>Saving your personal preference settings</li>
+        </ul>
+
+        <p>
+            <strong>We do NOT:</strong>
+        </p>
+        <ul>
+            <li>Upload any data to servers</li>
+            <li>Share data with third parties</li>
+            <li>Use data for advertising</li>
+            <li>Track your browsing behavior</li>
+            <li>Analyze your usage patterns</li>
+        </ul>
+
+        <h2>4. Data Storage</h2>
+        <p>
+            All data is stored in your local browser's <strong>IndexedDB</strong> database. Data is NOT:
+        </p>
+        <ul>
+            <li>Synced to the cloud</li>
+            <li>Uploaded to any server</li>
+            <li>Transmitted to other devices</li>
+            <li>Shared with any third party</li>
+            <li>Backed up to external services</li>
+        </ul>
+
+        <h2>5. Permission Usage</h2>
+        
+        <h3>5.1 Host Permissions (host_permissions: "&lt;all_urls&gt;")</h3>
+        <p>
+            PageMark needs to run on all web pages to:
+        </p>
+        <ul>
+            <li>Detect text selection on any webpage</li>
+            <li>Display highlight annotations visually on web pages</li>
+            <li>Restore previously created highlights when you revisit pages</li>
+            <li>Use DOM path positioning to accurately locate and display highlighted text</li>
+        </ul>
+        <p>
+            <strong>Data Collection:</strong> We do not collect any web page content or browsing history. We only store highlight data that you actively create (text, position, color, tags, notes). All data is stored locally in your browser only.
+        </p>
+
+        <h3>5.2 activeTab Permission</h3>
+        <p>
+            Used to:
+        </p>
+        <ul>
+            <li>Get the current active tab's URL to associate highlight data with specific web pages</li>
+            <li>Open the sidebar panel in the current active tab when you click the extension icon</li>
+            <li>Navigate to the corresponding tab and scroll to the highlight position when you click a highlight card in the sidebar</li>
+        </ul>
+        <p>
+            <strong>Data Usage:</strong> We only get the current active tab's URL (to associate highlight data). We do not access other tab information or track your tab switching behavior.
+        </p>
+
+        <h3>5.3 scripting Permission</h3>
+        <p>
+            Used to:
+        </p>
+        <ul>
+            <li>Inject content scripts when web pages load to:
+                <ul>
+                    <li>Listen for text selection events</li>
+                    <li>Create and manage highlight elements</li>
+                    <li>Handle user interactions (clicking highlights, showing floating buttons, etc.)</li>
+                </ul>
+            </li>
+            <li>Dynamically execute scripts when needed to restore highlight annotations</li>
+        </ul>
+        <p>
+            <strong>Data Usage:</strong> We only execute scripts on web pages you visit. We do not modify the original page content, do not access sensitive information on pages, and only process text that you actively select and highlight.
+        </p>
+
+        <h3>5.4 sidePanel Permission</h3>
+        <p>
+            Used to:
+        </p>
+        <ul>
+            <li>Display the sidebar interface, providing a user-friendly management interface for:
+                <ul>
+                    <li>Displaying a list of all highlight annotations</li>
+                    <li>Providing search and filter functionality</li>
+                    <li>Allowing users to edit, delete, and manage highlight annotations</li>
+                    <li>Displaying statistics and usage tips</li>
+                </ul>
+            </li>
+            <li>Centrally manage all highlight annotations in the sidebar for a better user experience</li>
+        </ul>
+        <p>
+            <strong>Data Usage:</strong> The sidebar only displays highlight data stored locally on your device. It does not access any external data and does not transmit data to external servers.
+        </p>
+
+        <h3>5.5 storage Permission</h3>
+        <p>
+            Used to:
+        </p>
+        <ul>
+            <li>Store highlight annotation data you create in local IndexedDB (via chrome.storage API), including:
+                <ul>
+                    <li>Highlight text content</li>
+                    <li>Highlight position information (DOM paths)</li>
+                    <li>Highlight colors, tags, and notes</li>
+                    <li>Highlight timestamps and sorting information</li>
+                </ul>
+            </li>
+            <li>Save your personal settings, such as default highlight color</li>
+            <li>Pass messages between content scripts and the sidebar (when the sidebar is not open)</li>
+        </ul>
+        <p>
+            <strong>Data Usage:</strong> All data is only stored in your local browser's IndexedDB. Data is not synced to the cloud, not uploaded to any server, and will be deleted when you clear browser data.
+        </p>
+
+        <h2>6. Data Deletion</h2>
+        <p>
+            You can delete data at any time by:
+        </p>
+        <ul>
+            <li>Deleting individual highlights in the sidebar</li>
+            <li>Using the "Clear Highlights" feature to delete highlights in bulk (current page or all pages)</li>
+            <li>Clearing browser data, which will delete all data</li>
+        </ul>
+        <p>
+            When you delete highlights, the data is permanently removed from your local browser storage and cannot be recovered.
+        </p>
+
+        <h2>7. Privacy Commitment</h2>
+        <ul>
+            <li>✅ <strong>Fully Offline</strong>: All features work locally, no internet connection required</li>
+            <li>✅ <strong>No Data Upload</strong>: No data is uploaded to external servers</li>
+            <li>✅ <strong>No Tracking</strong>: We do not track any user behavior</li>
+            <li>✅ <strong>No Ads</strong>: No advertisements, no ad-related data collection</li>
+            <li>✅ <strong>No Third-Party Services</strong>: We do not use any third-party analytics, advertising, or data collection services</li>
+        </ul>
+
+        <h2>8. Third-Party Services</h2>
+        <p>
+            PageMark <strong>does not use any third-party services</strong>. We do not integrate any:
+        </p>
+        <ul>
+            <li>Analytics tools</li>
+            <li>Advertising networks</li>
+            <li>Data collection services</li>
+            <li>Tracking services</li>
+            <li>Cloud storage services</li>
+        </ul>
+
+        <h2>9. Children's Privacy</h2>
+        <p>
+            PageMark does not collect any personal information, including children's information. Since we do not collect any data, we comply with all children's privacy protection requirements, including COPPA (Children's Online Privacy Protection Act).
+        </p>
+
+        <h2>10. Policy Changes</h2>
+        <p>
+            We may update this Privacy Policy from time to time. Any significant changes will be posted on this page with an updated "Last Updated" date. We encourage you to review this Privacy Policy periodically to stay informed about how we protect your information.
+        </p>
+        <p>
+            Your continued use of PageMark after any changes to this Privacy Policy constitutes your acceptance of such changes.
+        </p>
+
+        <h2>11. Contact Us</h2>
+        <div class="contact">
+            <p>
+                If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at:
+            </p>
+            <p>
+                <strong>Email:</strong> iamluoyanjun@gmail.com
+            </p>
+            <p style="margin-top: 15px;">
+                We will respond to your inquiry as soon as possible.
+            </p>
+        </div>
+
+        <div class="last-updated">
+            <p>Last Updated: January 22, 2026</p>
+        </div>
+    </div>
+</body>
+</html>
